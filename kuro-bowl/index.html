@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كورو بول | Kuro Bowl — رامن وأطباق يابانية في عمّان</title>
+<meta name="description" content="كورو بول في عمّان: رامن بمرق يُطبخ 18 ساعة، جيوزا مقرمشة، وصمّم وعاء الرامن بنفسك. فرعان في عبدون والرابية.">
+<meta name="theme-color" content="#121A4A">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Kuro Bowl | كورو بول","servesCuisine":["Japanese","Ramen"],"priceRange":"$$","telephone":"+962 6 592 2001","address":{"@type":"PostalAddress","addressLocality":"Amman","addressCountry":"JO"},"openingHours":"Mo-Su 12:00-23:00"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;800&family=Readex+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121A4A;--card:#F3F6FF;--lime:#D9F24A;--ink:#0B1033;--mut:#A9B6F0;--hot:#FF7A59;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0F163F}}
+:root[data-theme=dark]{--bg:#0F163F}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Readex Pro',sans-serif;background:var(--bg);color:#fff;line-height:1.75;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:Rubik,'Readex Pro',sans-serif;font-weight:800;line-height:1.2}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}ul{list-style:none}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.w{width:min(1040px,90%);margin-inline:auto}
+section{padding:70px 0}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:8px}h2 u{text-decoration:underline wavy var(--lime);text-underline-offset:10px;text-decoration-thickness:3px}
+.sub{color:var(--mut);margin-bottom:28px;max-width:540px}
+.pill{display:inline-block;border:0;border-radius:50px;padding:10px 26px;background:var(--lime);color:var(--ink);font-weight:600;cursor:pointer;transition:transform .2s}
+.pill:hover{transform:scale(1.05)}.pill.o{background:none;border:2px solid #fff;color:#fff}.pill.s{padding:4px 16px;font-size:.9rem}
+/* top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(15,22,63,.92);backdrop-filter:blur(10px)}
+.tb{display:flex;align-items:center;gap:14px;height:58px}
+.lg{font:800 1.4rem Rubik;margin-inline-end:auto;white-space:nowrap}.lg b{color:var(--lime)}
+.nv{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.nv::-webkit-scrollbar{display:none}
+.nv a{white-space:nowrap;padding:4px 14px;border-radius:50px;font-size:.92rem;color:var(--mut)}.nv a.on{background:#fff;color:var(--ink);font-weight:600}
+.lang{border:2px solid var(--mut);background:none;border-radius:50px;padding:2px 12px;cursor:pointer}
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center;min-height:calc(100svh - 100px)}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem)}.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{max-width:460px;margin:14px 0 24px;color:#d8dffa}
+.open{display:inline-flex;gap:8px;align-items:center;font-size:.9rem;border:1px solid var(--mut);border-radius:50px;padding:2px 14px;margin-bottom:16px}.open i{width:9px;height:9px;border-radius:50%;background:#5BE37A}.open.off i{background:var(--hot)}
+.bowl{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 55%,#FFE9A8 0 28%,var(--hot) 29% 45%,var(--ink) 46% 100%);border:10px solid var(--lime);display:grid;place-items:center;font-size:clamp(5rem,16vw,9rem);animation:sp 22s linear infinite;max-width:420px;justify-self:center;width:100%}
+.bowl span{animation:sp 22s linear infinite reverse}@keyframes sp{to{rotate:360deg}}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;color:var(--mut);font-size:.9rem}.facts b{display:block;font:800 1.6rem Rubik;color:#fff}
+/* menu accordion */
+.ac{background:var(--card);color:var(--ink);border-radius:18px;margin-bottom:10px;overflow:hidden}
+.ac>button{width:100%;display:flex;justify-content:space-between;align-items:center;padding:16px 22px;background:none;border:0;cursor:pointer;font:800 1.3rem Rubik;color:var(--ink)}
+.ac>button small{font:400 .85rem 'Readex Pro';opacity:.6;margin-inline-start:10px}.ac>button i{font-style:normal;transition:rotate .25s}.ac.on>button i{rotate:45deg}
+.ac ul{display:none;padding:0 22px 12px}.ac.on ul{display:block}
+.ac li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px dashed #b9c4ec}.ac li span:first-child{flex:1}.ac li em{font-style:normal;font-size:.85rem;opacity:.6}
+.pr{font:800 1.1rem Rubik}.add{width:34px;height:34px;border-radius:50%;border:0;background:var(--ink);color:var(--lime);font-size:1.3rem;cursor:pointer}
+/* build */
+.bd{background:var(--lime);color:var(--ink);border-radius:28px;padding:34px}
+.bd .sub{color:#3a4210}.bd h2 u{text-decoration-color:var(--ink)}
+.st{margin-bottom:16px}.st h3{font-size:1.1rem;margin-bottom:8px}
+.ch{display:flex;gap:8px;flex-wrap:wrap}
+.ch button{border:2px solid var(--ink);background:none;border-radius:50px;padding:4px 16px;cursor:pointer;color:var(--ink)}.ch button.on{background:var(--ink);color:var(--lime)}
+.bt{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;border-top:2px solid var(--ink);padding-top:16px}.bt .pr{font-size:1.8rem}
+.bt .pill{background:var(--ink);color:var(--lime)}
+/* order + book */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.bx{background:var(--card);color:var(--ink);border-radius:22px;padding:24px}.bx h3{font-size:1.5rem;margin-bottom:10px}
+.cr{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed #b9c4ec}.cr span:first-child{flex:1;font-size:.95rem}
+.cr button{width:26px;height:26px;border-radius:50%;border:2px solid var(--ink);background:#fff;cursor:pointer}
+.tot{display:flex;justify-content:space-between;font:800 1.3rem Rubik;margin:12px 0}
+.fm{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fm label{font-size:.85rem;font-weight:600;display:block}.fm .f2{grid-column:1/-1}
+input,select{width:100%;padding:8px 10px;border:2px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}
+.msg{grid-column:1/-1;text-align:center;font-weight:600;padding:8px;border-radius:10px}.msg.ok{background:#d4f5cf;color:#1d5a1a}.msg.er{background:#ffd9cf;color:#8a1d0a}
+/* visit */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.vs .tabs{display:flex;gap:8px;margin-bottom:12px}.vs .tabs button{border:2px solid var(--mut);background:none;border-radius:50px;padding:4px 18px;cursor:pointer}.vs .tabs button.on{background:#fff;color:var(--ink);border-color:#fff}
+.br{border:2px solid var(--mut);border-radius:22px;padding:22px}.br h3{font-size:1.5rem}
+footer{border-top:1px solid #2c3677;padding:20px 0;color:var(--mut);font-size:.88rem}.fo{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}.fo a:hover{color:var(--lime)}
+.bar{position:fixed;inset:auto 0 0;z-index:55;background:#fff;color:var(--ink);padding:10px 5% calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:14px;border-radius:22px 22px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.35)}
+.bar .pr{font-size:1.2rem}.bar .pill{margin-inline-start:auto;background:var(--ink);color:var(--lime)}.bar .pill.g{margin:0;background:none;border:2px solid var(--ink);color:var(--ink)}
+@media(max-width:820px){.hero,.two,.vs{grid-template-columns:1fr}.hero{min-height:0;padding-top:20px}.bowl{max-width:240px;order:-1}.bd{padding:22px}.fm{grid-template-columns:1fr}section{padding:48px 0}.lg{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w tb"><a href="#home" class="lg">كورو<b> بول</b></a><nav class="nv" id="nv"></nav><button class="lang" id="lb"></button></div></header>
+<main class="w">
+<section id="home"></section><section id="menu"></section><section id="build"></section><section id="order"></section><section id="visit"></section>
+</main>
+<footer><div class="w fo" id="ft"></div></footer>
+<div class="bar" id="bar"></div>
+<script>
+let L='ar',open='ram',br=0,B={b:2,n:0,t:[]},O={};
+const x=(a,e)=>L=='ar'?a:e,$=s=>document.querySelector(s),WA='962790000000',JD=p=>p.toFixed(2)+' '+x('د.أ','JD');
+const SEC=[['home','الرئيسية','Home'],['menu','القائمة','Menu'],['build','صمّم وعاءك','Build a bowl'],['order','طلب وحجز','Order & book'],['visit','زيارتنا','Visit']];
+const CATS=[['ram','رامن','Ramen'],['side','أطباق جانبية','Sides'],['rice','وجبات الأرز','Rice bowls'],['drk','مشروبات','Drinks'],['swt','حلويات','Sweets']];
+const M=[['ram','رامن تونكوتسو','Tonkotsu Ramen',7.5,'مرق لحم كثيف 18 ساعة','18-hour creamy pork broth'],['ram','رامن شويو','Shoyu Ramen',6,'مرق صافٍ بصلصة الصويا','Clear soy-sauce broth'],['ram','رامن ميسو','Miso Ramen',6.5,'مرق ميسو وذرة وزبدة','Miso broth with corn and butter'],['ram','رامن حار بالسمسم','Spicy Sesame Ramen',7,'نكهة سمسم محمّص وفلفل','Toasted sesame and chili'],['ram','رامن نباتي','Veggie Ramen',6,'مرق أعشاب وفطر','Mushroom and herb broth'],
+['side','جيوزا دجاج (6)','Chicken Gyoza (6)',4.5,'مقلية ومقرمشة','Pan-fried and crisp'],['side','إدامامي','Edamame',3,'بملح البحر','With sea salt'],['side','تاكوياكي (5)','Takoyaki (5)',5,'كرات أخطبوط','Octopus bites'],['side','كاراغي','Karaage',5.5,'دجاج ياباني مقرمش','Japanese fried chicken'],
+['rice','دون دجاج تيرياكي','Chicken Teriyaki Don',6.5,'أرز وبيضة وصلصة تيرياكي','Rice, egg and teriyaki glaze'],['rice','دون لحم غيودون','Gyudon',7.5,'لحم رقيق وبصل مطهو','Thin beef and simmered onion'],['rice','أرز كاري كاتسو','Katsu Curry',7,'دجاج مقرمش وكاري ياباني','Crispy cutlet with Japanese curry'],
+['drk','شاي أخضر مثلّج','Iced Green Tea',2.5,'',''],['drk','رامونيه','Ramune',3,'صودا يابانية بالنكهات','Japanese soda'],['drk','ماتشا لاتيه','Matcha Latte',4,'',''],
+['swt','موتشي (3)','Mochi (3)',4,'آيس كريم بالمانجو والفراولة','Mango and strawberry ice cream'],['swt','دوراياكي','Dorayaki',3.5,'فطيرتان بحشوة الفاصولياء الحمراء','Red bean pancakes']];
+const BROTH=[['شويو','Shoyu',6],['ميسو','Miso',6.5],['تونكوتسو','Tonkotsu',7.5],['حار بالسمسم','Spicy sesame',7]],NOOD=[['رفيعة','Thin',0],['مموجة','Wavy',0],['أودون','Udon',.5]],TOP=[['بيضة مسلوقة','Soft egg',1],['لحم مشوي','Chashu',2.5],['فطر','Mushrooms',1],['ذرة وزبدة','Corn & butter',1],['أعشاب بحر','Nori',.5],['دجاج كاتسو','Katsu chicken',2.5]];
+const BRS=[['عبدون','Abdoun','شارع عبدون، عمّان','Abdoun St, Amman','+962 6 592 2001','Abdoun Amman Jordan'],['الرابية','Rabieh','الرابية، عمّان','Rabieh, Amman','+962 6 592 2002','Rabieh Amman Jordan']];
+const bp=()=>BROTH[B.b][2]+NOOD[B.n][2]+B.t.reduce((s,i)=>s+TOP[i][2],0);
+const chs=(a,k,m)=>`<div class="ch">${a.map((o,i)=>`<button class="${(m?B.t.includes(i):B[k]==i)?'on':''}" data-a="${m?'tp':'b'+k}" data-v="${i}">${x(o[0],o[1])}</button>`).join('')}</div>`;
+
+function home(){const h=(+new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Amman',hour:'numeric',hour12:false}).format(new Date()))%24,on=h>=12&&h<23;
+$('#home').innerHTML=`<div class="hero"><div><div class="open ${on?'':'off'}"><i></i>${on?x('مفتوح الآن · حتى 11 مساءً','Open now · until 11 PM'):x('مغلق الآن · نفتح 12 ظهراً','Closed now · opens 12 PM')}</div>
+<h1>${x('وعاء واحد<br><em>يكفي ليومك</em>','One bowl<br><em>to fix your day</em>')}</h1><p>${x('نطبخ مرقنا 18 ساعة ونسحب النودلز طازجاً كل صباح. من طوكيو إلى عمّان، في وعاء ساخن.','We simmer our broth for 18 hours and pull noodles fresh every morning. From Tokyo to Amman, in one hot bowl.')}</p>
+<a class="pill" href="#menu">${x('تصفّح القائمة','Browse the menu')}</a> <a class="pill o" href="#build">${x('صمّم وعاءك','Build your bowl')}</a>
+<div class="facts"><span><b>18${x('س','h')}</b>${x('لطبخ المرق','broth simmer')}</span><span><b>2</b>${x('فرعان','branches')}</span><span><b>2021</b>${x('بدأنا','since')}</span></div></div>
+<div class="bowl" aria-hidden="true"><span>🍜</span></div></div>`}
+function menu(){$('#menu').innerHTML=`<h2><u>${x('القائمة','Menu')}</u></h2><p class="sub">${x('افتح القسم الذي تريده، وأضف إلى طلبك بضغطة.','Open a section and add to your order with one tap.')}</p>`+CATS.map(c=>{const it=M.map((m,i)=>[m,i]).filter(z=>z[0][0]==c[0]);return`<div class="ac ${open==c[0]?'on':''}"><button data-a="ac" data-v="${c[0]}">${x(c[1],c[2])}<small>${it.length}</small><i>+</i></button><ul>${it.map(([m,i])=>`<li><span>${x(m[1],m[2])}${m[4]?` <em>${x(m[4],m[5])}</em>`:''}</span><span class="pr">${JD(m[3])}</span><button class="add" data-a="add" data-v="${i}" aria-label="${x('أضف','Add')}">+</button></li>`).join('')}</ul></div>`}).join('')}
+function build(){$('#build').innerHTML=`<div class="bd"><h2><u>${x('صمّم وعاءك','Build your bowl')}</u></h2><p class="sub">${x('اختر المرق والنودلز والإضافات، ونحضّره لك كما تحب.','Pick broth, noodles and toppings, and we make it your way.')}</p>
+<div class="st"><h3>${x('المرق','Broth')}</h3>${chs(BROTH,'b')}</div><div class="st"><h3>${x('النودلز','Noodles')}</h3>${chs(NOOD,'n')}</div><div class="st"><h3>${x('الإضافات','Toppings')}</h3>${chs(TOP,'t',1)}</div>
+<div class="bt"><span class="pr">${JD(bp())}</span><button class="pill" data-a="addb">${x('أضف وعائي للطلب','Add my bowl to the order')}</button></div></div>`}
+function order(){const ks=Object.keys(O);
+$('#order').innerHTML=`<div class="two"><div class="bx"><h3>${x('طلبك','Your order')}</h3>${ks.length?ks.map(k=>`<div class="cr"><span>${x(O[k].a,O[k].e)}</span><button data-a="dec" data-v="${k}">−</button><b>${O[k].q}</b><button data-a="inc" data-v="${k}">+</button><span>${JD(O[k].p*O[k].q)}</span></div>`).join(''):`<p>${x('طلبك فارغ. أضف من القائمة أو صمّم وعاءك.','Your order is empty. Add from the menu or build a bowl.')}</p>`}
+<div class="tot"><span>${x('المجموع','Total')}</span><span>${JD(tot())}</span></div><a class="pill" id="wa" target="_blank" rel="noopener" href="${wa()}">${x('إرسال عبر واتساب','Send via WhatsApp')}</a></div>
+<div class="bx"><h3>${x('احجز طاولة','Book a table')}</h3><form class="fm" id="rs" novalidate><div><label>${x('الاسم','Name')}</label><input name="n" maxlength="80"></div><div><label>${x('الهاتف','Phone')}</label><input name="p" type="tel" maxlength="20" placeholder="07xxxxxxxx"></div>
+<div><label>${x('الفرع','Branch')}</label><select>${BRS.map(b=>`<option>${x(b[0],b[1])}</option>`).join('')}</select></div><div><label>${x('الأشخاص','Guests')}</label><input type="number" min="1" max="30" value="2"></div>
+<div><label>${x('التاريخ','Date')}</label><input type="date" name="d" min="${new Date().toISOString().split('T')[0]}"></div><div><label>${x('الوقت','Time')}</label><input type="time" name="t" min="12:00" max="22:30"></div>
+<div class="f2"><button class="pill" style="width:100%">${x('تأكيد الحجز','Confirm booking')}</button></div><div class="msg" hidden></div></form></div></div>`}
+function visit(){const b=BRS[br];
+$('#visit').innerHTML=`<div class="vs"><div><h2><u>${x('زيارتنا','Visit us')}</u></h2><p class="sub">${x('بدأنا عام 2021 بمطبخ صغير وفكرة بسيطة: رامن حقيقي بنكهة تناسب عمّان. اليوم لدينا فرعان، والمرق ما زال يُطبخ على مهل.','We started in 2021 with a tiny kitchen and a simple idea: real ramen made for Amman. Today we have two branches, and the broth is still unhurried.')}</p></div>
+<div><div class="tabs">${BRS.map((r,i)=>`<button class="${i==br?'on':''}" data-a="br" data-v="${i}">${x(r[0],r[1])}</button>`).join('')}</div><div class="br"><h3>${x(b[0],b[1])}</h3><p>📍 ${x(b[2],b[3])}</p><p dir="ltr" style="text-align:${L=='ar'?'right':'left'}">📞 ${b[4]}</p><p>🕛 ${x('يومياً 12 ظهراً – 11 مساءً','Daily 12 PM – 11 PM')}</p><a class="pill s" style="margin-top:10px" target="_blank" rel="noopener" href="https://www.google.com/maps?q=${encodeURIComponent(b[5])}">${x('افتح في الخرائط','Open in Maps')}</a></div></div></div>`}
+const tot=()=>Object.values(O).reduce((s,o)=>s+o.p*o.q,0),cnt=()=>Object.values(O).reduce((s,o)=>s+o.q,0);
+const wa=()=>{const ks=Object.keys(O);return ks.length?`https://wa.me/${WA}?text=${encodeURIComponent(x('طلب جديد من كورو بول:\n','New order from Kuro Bowl:\n')+ks.map(k=>`${O[k].q}× ${x(O[k].a,O[k].e)}`).join('\n')+`\n${x('المجموع','Total')}: ${JD(tot())}`)}`:'#'};
+function chrome(){document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';document.title=x('كورو بول | رامن وأطباق يابانية في عمّان','Kuro Bowl | Ramen & Japanese in Amman');
+$('#nv').innerHTML=SEC.map(s=>`<a href="#${s[0]}" data-s="${s[0]}">${x(s[1],s[2])}</a>`).join('');$('#lb').textContent=x('EN','عربي');
+$('#ft').innerHTML=`<span>© ${new Date().getFullYear()} ${x('كورو بول','Kuro Bowl')}</span><span><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a> · <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a> · <a href="https://wa.me/${WA}" target="_blank" rel="noopener">${x('واتساب','WhatsApp')}</a></span>`;bar()}
+function bar(){$('#bar').innerHTML=`<span>🛍️ <b>${cnt()}</b></span><span class="pr">${JD(tot())}</span><a class="pill g s" href="#order">${x('طلبي','My order')}</a><a class="pill s" target="_blank" rel="noopener" href="${wa()}">${x('أرسل واتساب','WhatsApp')}</a>`}
+const all=()=>{chrome();home();menu();build();order();visit();spy()};
+const upd=()=>{order();bar()};
+const add=(k,a,e,p)=>{O[k]=O[k]||{a,e,p,q:0};O[k].q++;upd()};
+let io;function spy(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll('#nv a').forEach(a=>a.classList.toggle('on',a.dataset.s==e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});document.querySelectorAll('main section').forEach(s=>io.observe(s))}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a],#lb');if(!t)return;if(t.id=='lb'){L=L=='ar'?'en':'ar';return all()}const a=t.dataset.a,k=t.dataset.v;
+if(a=='ac'){open=open==k?'':k;menu()}
+else if(a=='add'){const m=M[k];add('m'+k,m[1],m[2],m[3]);t.animate([{scale:1},{scale:1.3},{scale:1}],250)}
+else if(a=='bb'){B.b=+k;build()}else if(a=='bn'){B.n=+k;build()}
+else if(a=='tp'){const i=+k;B.t=B.t.includes(i)?B.t.filter(z=>z!=i):[...B.t,i];build()}
+else if(a=='addb'){const tp=B.t.map(i=>TOP[i]);add('b'+BROTH[B.b][1]+NOOD[B.n][1]+B.t.join(),'وعاء خاص: '+BROTH[B.b][0]+' + '+NOOD[B.n][0]+tp.map(z=>' + '+z[0]).join(''),'Custom bowl: '+BROTH[B.b][1]+' + '+NOOD[B.n][1]+tp.map(z=>' + '+z[1]).join(''),bp())}
+else if(a=='inc'){O[k].q++;upd()}else if(a=='dec'){if(--O[k].q<1)delete O[k];upd()}
+else if(a=='br'){br=+k;visit()}});
+document.addEventListener('submit',e=>{e.preventDefault();const f=e.target,m=f.querySelector('.msg');let er='';
+if(f.n.value.trim().length<2)er=x('أدخل اسمك (حرفان على الأقل).','Enter your name (2+ characters).');
+else if(!/^\+?[0-9\s]{8,15}$/.test(f.p.value.trim()))er=x('أدخل رقم هاتف صحيحاً.','Enter a valid phone number.');
+else if(!f.d.value)er=x('اختر تاريخ الحجز.','Choose a booking date.');
+else if(!f.t.value)er=x('اختر وقت الحجز.','Choose a booking time.');
+m.hidden=false;m.className='msg '+(er?'er':'ok');m.textContent=er||x('تم استلام حجزك. سنتصل بك للتأكيد.','Booking received. We will call to confirm.');if(!er)f.reset()});
+all();
+</script>
+</body>
+</html>
